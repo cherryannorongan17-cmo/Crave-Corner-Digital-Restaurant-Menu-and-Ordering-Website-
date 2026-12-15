@@ -1,0 +1,1005 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* =====================================
+   1. GENERAL SETTINGS
+===================================== */
+
+:root {
+    --primary: #6B1727;
+    --secondary: #8B2638;
+    --dark: #35121B;
+    --light: #FFF4E6;
+    --cream: #F5E5D2;
+    --white: #FFFFFF;
+    --gray: #777777;
+    --border: #E8D6C9;
+    --green: #39834C;
+    --red: #C0392B;
+
+    --container: 1200px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* =====================================
+   2. GENERAL SECTIONS
+===================================== */
+
+.section {
+    width: 100%;
+    max-width: var(--container);
+    margin: auto;
+    padding: 65px 35px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   3. HEADER AND NAVIGATION
+===================================== */
+
+.site-header {
+    width: 100%;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 5%;
+    background: var(--dark);
+    box-shadow: 0 3px 15px rgba(53,18,27,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.brand img {
+    width: 80px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* NAVIGATION LINKS */
+
+.main-nav {
+    background-color: maroon;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.main-nav a {
+    background-color: maroon;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--white);
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: red;
+    
+    
+}
+
+/* ===== MENU TOOLBAR ===== */
+.menu-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+/* =====================================
+   STICKY BAR - Hindi nawawala pag nag-scroll
+   ===================================*/
+
+.sticky-bar{
+  position: sticky;
+  top: 60px;
+  z-index: 90;
+  background-color: #FFF8EC; 
+  padding: 10px 12px 8px 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+/* Search + Cart row */
+.menu-toolbar{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.search-box{
+  flex: 1;
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 11px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.search-box span{
+  font-size: 18px;
+  color: #888;
+}
+
+.search-box input{
+  border: 0;
+  outline: 0;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.cart-shortcut{
+  background-color: #6B0F0F;
+  color: #fff;
+  padding: 11px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.cart-count{
+  background-color: #D4A24A;
+  color: #3D0808;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 900;
+}
+/* HAMBURGER BUTTON */
+
+.nav-toggle {
+    display: none;
+}
+
+/* ===== CATEGORY NAVIGATION ===== */
+.category-filters {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px 0 40px;
+    width: 100%;
+}
+
+
+/* =====================================
+   4. BUTTONS
+===================================== */
+
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(53,18,27,0.15);
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--secondary);
+}
+
+.btn-gold {
+    background: var(--cream);
+    color: var(--primary);
+}
+
+.btn-gold:hover {
+    background: #EBD4BD;
+}
+
+.btn-outline {
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+.btn-light {
+    background: var(--cream);
+    color: var(--dark);
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* =========================================
+   CATEGORY FILTERS 
+   ========================================= */
+
+.category-filters{
+  background-color: #FFF8EC; 
+  padding: 12px 12px;
+  border-radius: 0; 
+  display: flex;
+  gap: 8px;
+  flex-wrap: nowrap;
+  overflow-x: auto; 
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.category-filters::-webkit-scrollbar{
+  display: none; 
+}
+
+.filter-btn{
+  background-color: #EFE9DB; 
+  color: #2B2B2B;
+  border: 0; 
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap; 
+  flex-shrink: 0; 
+  transition: 0.2s;
+}
+
+.filter-btn:hover{
+  background-color: #E3DCC8;
+}
+
+.filter-btn.active{
+  background-color: #D9EED3; 
+  font-weight: 700;
+}
+
+.filter-btn:active{
+  transform: scale(0.96);
+}
+/* =====================================
+   5. HOME PAGE / HERO
+===================================== */
+
+.hero {
+    width: 100%;
+    min-height: 520px;
+    padding: 70px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    background: linear-gradient(
+        120deg,
+        #35121B,
+        #6B1727,
+        #8B2638
+    );
+
+    color: var(--white);
+    overflow: hidden;
+}
+
+.hero-content {
+    width: 55%;
+    max-width: 600px;
+    animation: slideUp 1s ease;
+}
+
+.hero .eyebrow {
+    color: #F5D8C2;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero h1 em {
+    color: #F5D8C2;
+}
+
+.hero p {
+    font-size: 15px;
+    color: #F9EDE5;
+    margin-bottom: 28px;
+    max-width: 500px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* HERO LOGO */
+
+.hero-logo-wrap {
+    width: 330px;
+    height: 330px;
+    flex-shrink: 0;
+
+    background: #F5E5D2(255,255,255,0.12);
+    border: 2px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+
+    animation: float 4s ease-in-out infinite;
+}
+
+.hero-logo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* =====================================
+   6. SECTION HEADING
+===================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-heading h2 {
+    font-size: clamp(24px, 3vw, 32px);
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* =====================================
+   7. PRODUCT CARDS
+===================================== */
+
+.product-grid { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 12px; 
+  width: 100%; 
+  padding: 12px;
+  max-width: 800px; 
+  margin: 0 auto; 
+} 
+
+
+main{
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.section{
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+
+.product-grid{
+  display: flex;
+  flex-direction: column;
+  gap: 10px; 
+  width: 100%;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important; 
+}
+
+.product-card{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 12px 14px; 
+  background-color: #FFFFFF;
+  border: 0; 
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  border-radius: 0 !important;
+  overflow: hidden;
+  box-shadow: none; 
+  transition: 0.3s ease;
+}
+
+.product-card:hover{
+  transform: none; 
+  box-shadow: none;
+  background-color: #FFF8EC; 
+}
+
+.product-card img{
+  width: 110px;
+  height: 110px;
+  min-width: 110px;
+  max-width: 110px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  flex-shrink: 0;
+}
+
+
+.product-info { 
+  flex: 1; 
+  min-width: 0; 
+  padding: 0; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center;
+} 
+
+/* FOOD NAME AND PRICE */
+.product-heading { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: flex-start; 
+  gap: 10px; 
+  margin-bottom: 4px; 
+} 
+
+.product-info h3 { 
+  font-size: 17px; 
+  font-weight: 700; 
+  color: #35121b; 
+  margin: 0; 
+  line-height: 1.2; 
+} 
+
+/* FOOD PRICE */ 
+.product-price { 
+  color: #a83246; 
+  font-size: 16px; 
+  font-weight: 700; 
+  white-space: nowrap; 
+} 
+
+/* FOOD DESCRIPTION */ 
+.product-info p { 
+  font-size: 13px; 
+  line-height: 1.4; 
+  color: #666; 
+  margin-bottom: 8px; 
+} 
+
+
+.product-card{
+  position: relative;
+  padding-right: 14px;
+}
+
+.product-info{
+  padding-right: 105px; 
+}
+
+.product-info button,
+.product-card button{
+  position: absolute; 
+  right: 14px; 
+  transform: translateY(-50%); 
+  align-self: auto;
+
+  background-color: #6B0F0F;
+  color: #fff;
+  border: 0;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 12px; 
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.product-info button:hover,
+.product-card button:hover{
+  background-color: #8A1A1A;
+}
+/* RESPONSIVE - PHONE */
+@media screen and (max-width: 600px) { 
+  .product-grid{ 
+    padding: 10px; 
+    gap: 10px; 
+  } 
+  .product-card { 
+    gap: 12px; 
+    padding: 10px; 
+    align-items: center;
+  } 
+  .product-card img { 
+    width: 95px; /* MAS MALIIT PA SA PHONE */
+    height: 95px; 
+    min-width: 95px;
+    max-width: 95px;
+    border-radius: 10px;
+  } 
+  .product-heading { 
+    flex-direction: row; 
+    justify-content: space-between; 
+    gap: 8px; 
+    margin-bottom: 3px; 
+  } 
+  .product-info h3 { 
+    font-size: 16px; 
+  } 
+  .product-price { 
+    font-size: 15px; 
+  } 
+  .product-info p { 
+    font-size: 12px; 
+    line-height: 1.4; 
+    margin-bottom: 7px;
+  } 
+  .product-info{
+    padding: 0;
+  }
+} 
+
+/* FOOTER */ 
+.site-footer { 
+  padding: 25px 6%; 
+}
+
+.promo-band h2 {
+    color: var(--primary);
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.promo-band p {
+    color: var(--dark);
+    font-size: 14px;
+}
+
+/* =====================================
+   9. FOOTER
+===================================== */
+
+.site-footer {
+    background: var(--primary);
+    color: var(--white);
+    padding: 30px 8%;
+    text-align: center;
+}
+
+.site-footer p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+/* =====================================
+   10. ANIMATIONS
+===================================== */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* =====================================
+   11. TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .site-header {
+        padding: 12px 3%;
+    }
+
+    .brand img {
+        width: 65px;
+    }
+
+    .main-nav {
+        gap: 13px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 5%;
+        gap: 25px;
+    }
+
+    .hero-logo-wrap {
+        width: 250px;
+        height: 250px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =====================================
+   12. MOBILE RESPONSIVE
+   ALL NAVIGATION LINKS REMAIN VISIBLE
+===================================== */
+
+@media (max-width: 600px) {
+
+    /* HEADER */
+
+    .site-header {
+        min-height: auto;
+        padding: 12px 4%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .brand {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .brand img {
+        width: 70px;
+        height: 55px;
+    }
+
+    /* HIDE HAMBURGER */
+
+    .nav-toggle {
+        display: none !important;
+    }
+
+    /* KEEP ALL NAVIGATION LINKS VISIBLE */
+
+    .main-nav {
+        display: flex !important;
+        visibility: visible;
+        opacity: 1;
+
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+
+        gap: 10px 16px;
+        padding: 10px 0 5px;
+        position: static;
+        background: var(--white);
+        box-shadow: none;
+    }
+
+    .main-nav a {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    /* HERO */
+
+    .hero {
+        min-height: auto;
+        padding: 50px 6%;
+
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-logo-wrap {
+        width: 210px;
+        height: 210px;
+    }
+
+    /* SECTIONS */
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+
+/* =================================
+   FOOD MENU - HORIZONTAL FOOD LIST
+================================= */
+
+.product-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+/* FOOD ITEM CONTAINER */
+
+.product-card {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 25px;
+
+    width: 100%;
+    padding: 22px;
+
+    background-color: #f8f8f8;
+    border: none;
+    border-radius: 5px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+
+    transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(53, 18, 27, 0.12);
+}
+
+/* FOOD IMAGE */
+
+.product-card img {
+    width: 230px;
+    height: 230px;
+    min-width: 230px;
+
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+/* FOOD INFORMATION */
+
+.product-info {
+    flex: 1;
+    min-width: 0;
+    padding: 5px 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* FOOD NAME AND PRICE */
+
+.product-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.product-info h3 {
+    font-size: 25px;
+    font-weight: 600;
+    color: #35121b;
+    margin: 0;
+}
+
+/* FOOD PRICE */
+
+.product-price {
+    color: #a83246;
+    font-size: 25px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* FOOD DESCRIPTION */
+
+.product-info p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    .product-card {
+    gap: 15px;
+    padding: 12px;
+}
+
+.product-card img {
+    width: 115px;
+    height: 125px;
+    min-width: 115px;
+}
+
+.sold-out-label {
+    display: inline-block;
+    background-color: #a52a2a;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.product-card.is-sold-out {
+    opacity: 0.8;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+.product-heading {
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.product-info h3 {
+    font-size: 17px;
+}
+
+.product-price {
+    font-size: 17px;
+}
+
+.product-info p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+}
+ 
+    /* FOOTER */
+
+    .site-footer {
+        padding: 25px 6%;
+    }
+}
+
+/* =====================================
+   13. SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 360px) {
+
+    .main-nav {
+        gap: 9px 12px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-logo-wrap {
+        width: 180px;
+        height: 180px;
+    }
+
+    .btn {
+        padding: 10px 17px;
+        font-size: 12px;
+    }
+}

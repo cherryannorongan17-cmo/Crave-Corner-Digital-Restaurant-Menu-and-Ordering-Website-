@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crave Corner - Your cravings, just a click away.">
+  <title>Crave Corner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src = "crave-corner-logo.png" alt="Crave Corner logo"></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html">Order <span class="cart-count">0</span></a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">WELCOME TO CRAVE CORNER</span>
+        <h1>Your cravings,<br><em>just a click away.</em></h1>
+        <p>Good food, friendly prices, and a convenient way to order your favorites. Discover something delicious today!</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="menu.html">Explore Our Menu</a>
+          <a class="btn btn-outline" href="about.html">Get to Know Us</a>
+        </div>
+      </div>
+      <div class="hero-logo-wrap"><img src = "crave-corner-logo.png" alt="Crave Corner restaurant logo"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <span class="eyebrow">MADE TO SATISFY</span>
+        <h2>What's on your mind today?</h2>
+        <p>Choose from our customer favorites and affordable meal deals.</p>
+      </div>
+      <div id="featuredMeals" class="product-grid"></div>
+      <div class="center space-top"><a class="btn btn-primary" href="menu.html">See Full Menu</a></div>
+    </section>
+
+    <section class="promo-band">
+      <div><span class="eyebrow">GOOD FOOD. SMART PRICE.</span><h2>Student Combo Meals</h2><p>Delicious and budget-friendly meals for busy students.</p></div>
+      <a class="btn btn-gold" href="menu.html#combos">Find Your Combo</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Crave Corner</strong> · Your cravings, just a click away.</p>
+    <p>© <span class="current-year"></span> Crave Corner. Student project demonstration.</p>
+  </footer>
+</body>
+</html>

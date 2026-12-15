@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crave Corner | Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="crave-corner-logo.png" alt="Crave Corner logo"></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a><a class="active" href="menu.html">Menu</a>
+      <a href="order.html">Order <span class="cart-count">0</span></a><a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-banner">
+      <span class="eyebrow">FRESHLY SELECTED FOR YOU</span>
+      <h1>Our Digital Menu</h1>
+      <p>Browse, search, and add your favorites to your cart.</p>
+    </section>
+<div class="sticky-bar">
+    <section class="menu-toolbar">
+      <label class="search-box"><span>⌕</span><input id="menuSearch" type="search" placeholder="Search food, drinks, desserts..." aria-label="Search menu"></label>
+      <a class="cart-shortcut" href="order.html">🛒 Your Cart <span class="cart-count">0</span></a>
+    </section>
+    
+ <div id="categoryFilters" class="category-filters">
+      <button class="filter-btn active" data-category="All">All Items</button>
+      <button class="filter-btn" data-category="Food">Food</button>
+      <button class="filter-btn" data-category="Drinks">Drinks</button>
+      <button class="filter-btn" data-category="Desserts">Desserts</button>
+      <button class="filter-btn" data-category="Combo Meals">Combo Meals</button>
+      <button class="filter-btn" data-category="Specialty">Specialty</button>
+    </div>  
+</div> <br>
+ <!-- FOOD ITEMS -->
+ 
+ <h2>Food</h2><br>
+    <div class="product-grid" id="menuContainer">
+
+        <div class="product-card" data-category="rice">
+
+            <img src="1797247579902.jpg" alt="rice"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Rice</h3>
+
+                <p>Plain rice.</p>
+
+                <span class="product-price">₱25</span>
+
+                <button class="btn btn-primary"
+                    onclick="addToCart('Rice', 25)">
+                    Add to Cart
+                </button>
+
+            </div>
+        </div>
+        
+
+        <div class="product-card" data-category="adobo">
+
+            <img src="IMG_213c66b1-8b73-4ed0-8845-01f651ed594f.jpg" alt="adobo"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Adobo</h3>
+
+                <p>You can get 5 sliced pieces of chicken in one order.</p>
+
+                <span class="product-price">₱109</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('Adobo', 109)">
+                    Add to Cart
+                </button>
+
+               
+
+            </div>
+        </div>
+        
+
+        <div class="product-card" data-category="sinigang">
+
+            <img src="received_1903671021077744.jpeg" alt="sinigang"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Sinigang</h3>
+
+                <p>A sour taste.</p>
+
+                <span class="product-price">₱85</span>
+                 <button class="btn btn-primary"
+                    onclick="addToCart('Sinigang', 85)">
+                    Add to Cart
+                </button>
+
+
+            </div>
+        </div>
+
+
+        <div class="product-card" data-category="fried">
+
+            <img src="1797249004669.jpg" alt="fried"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Fried Chicken</h3>
+
+                <p>Crispy Licious fried chicken, with 4 pieces of chicken in ow bucket.</p>
+
+                <span class="product-price">₱100</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('FriedChicken', 100)">
+                    Add to Cart
+                </button>
+
+
+            </div>
+        </div>
+      
+        <div class="product-card" data-category="spaghetti">
+
+            <img src="Messenger_creation_903020709540240.jpeg" alt="spaghetti"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Spaghetti</h3>
+
+                <p>A saucey spaghetti.</p>
+
+                <span class="product-price">₱40</span>
+
+                <button class="btn btn-primary"
+                    onclick="addToCart('Spaghetti', 40)">
+                    Add to Cart
+                </button>
+
+            </div>
+        </div>
+        
+
+        <div class="product-card" data-category="sisig">
+
+            <img src="1797247677783.jpg" alt="sisig"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Pork Sisig</h3>
+
+                <p>A spicy pork, suit your taste</p>
+
+                <span class="product-price">₱80</span>
+                 <button class="btn btn-primary"
+                    onclick="addToCart('PorkSisig', 80)">
+                    Add to Cart
+                </button>
+
+               
+
+            </div>
+        </div>
+
+
+        
+    <h2>Drinks</h2>
+    
+
+        <div class="product-card" data-category="pineapple">
+
+            <img src="Messenger_creation_980597858238331.jpeg" alt="pineapple"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Pineapple Juice</h3>
+
+                <p>Our pineapple juice.</p>
+
+                <span class="product-price">₱20</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('PineappleJuice', 20)">
+                    Add to Cart
+                </button>
+
+                
+
+            </div>
+        </div>
+        
+
+        <div class="product-card" data-category="nestea">
+
+            <img src="Messenger_creation_2442484799618595.jpeg" alt="nestea"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Nestea</h3>
+
+                <p>Our nestea juice lemon flavor.</p>
+
+                <span class="product-price">₱20</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('Nestea', 20)">
+                    Add to Cart
+                </button>
+
+               
+            </div>
+        </div>
+        
+
+        <div class="product-card" data-category="coke">
+
+            <img src="Messenger_creation_4731559367172055.jpeg" alt="coke"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Coke</h3>
+
+                <p>All favorites.</p>
+
+                <span class="product-price">₱30</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('Coke', 30)">
+                    Add to Cart
+                </button>
+
+               
+
+            </div>
+        </div>
+
+    
+    <h2>Dessert</h2>
+
+        <div class="product-card" data-category="fries">
+
+            <img src="Messenger_creation_1040727508289931.jpeg" alt="fries"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Fries</h3>
+
+                <p>A crunchy texture what makes you this favorites.</p>
+
+                <span class="product-price">₱30</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('Fries', 30)">
+                    Add to Cart
+                </button>
+
+
+                
+            </div>
+        </div>
+
+    
+
+        <div class="product-card" data-category="halo">
+
+            <img src="Messenger_creation_2061691164543736.jpeg" alt="halo"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Halo-halo</h3>
+
+                <p>.</p>
+
+                <span class="product-price">₱49</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('Halohalo', 49)">
+                    Add to Cart
+                </button>
+
+
+               
+
+            </div>
+        </div>
+
+
+
+
+        <div class="product-card" data-category="choco">
+
+            <img src="Messenger_creation_1093795647009005.jpeg" alt="choco"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Choco Delight</h3>
+
+                <p> A chocolate cake with ice cream as topings.</p>
+
+                <span class="product-price">₱69</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('ChocolateDelight', 69)">
+                    Add to Cart
+                </button>
+
+
+               
+
+            </div>
+        </div>
+
+
+
+        <div class="product-card" data-category="lecheplan">
+
+            <img src="Messenger_creation_1978857273089551.jpeg" alt="Lecheplan"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Leche Plan</h3>
+
+                <p> A softy lofy leche plan.</p>
+
+                <span class="product-price">₱39</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('LechePlan', 39)">
+                    Add to Cart
+                </button>
+
+               
+
+            </div>
+        </div>
+
+
+    
+    
+     <h2>Combo Meals</h2>
+    
+
+        <div class="product-card" data-category="comboadobo">
+
+            <img src="1797247666170.jpg" alt="comboadobo"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Adobo Combo</h3>
+
+                <p>Combo meal 1 - rice,adobo, and lumpia with drinks.</p>
+
+                <span class="product-price">₱89</span>
+                 <button class="btn btn-primary"
+                    onclick="addToCart('AdoboCombo', 89)">
+                    Add to Cart
+                </button>
+
+               
+
+            </div>
+        </div>
+    
+
+        <div class="product-card" data-category="combofried">
+
+            <img src="1797247602844.jpg" alt="combofried"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>FriedChicken Combo</h3>
+
+                <p>Combo meal 2 - rice and fried chicken with drinks.</p>
+
+                <span class="product-price">₱69</span>
+                  <button class="btn btn-primary"
+                    onclick="addToCart('FriedChickenCombo', 69)">
+                    Add to Cart
+                </button>
+
+                 <button disabled="soldout">Sold out </button>
+            
+
+            </div>
+        </div>
+        
+         <div class="product-card" data-category="combosisig">
+
+            <img src="1797247647721.jpg" alt="combosisig"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Sisig Combo</h3>
+
+                <p>Combo meal 3 - rice, pork sisig and egg with drinks.</p>
+
+                <span class="product-price">₱79</span>
+                  <button class="btn btn-primary"
+                    onclick="addToCart('FriedChickenCombo', 79)">
+                    Add to Cart
+                </button>
+
+            
+
+            </div>
+        </div>
+    
+    
+     <h2>Specialty</h2>
+
+
+        <div class="product-card" data-category="lechon">
+
+            <img src="received_1530580145589176.jpeg" alt="lechon"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3>Lechon Kawali</h3>
+
+                <p>This lechon kawali is the best specialty in restaurant.</p>
+
+                <span class="product-price">₱199</span>
+
+                <button class="btn btn-primary"
+                    onclick="addToCart('LechonKawali', 199)">
+                    Add to Cart
+                </button>
+
+            </div>
+        </div>
+
+
+        <div class="product-card" data-category="sisig">
+
+            <img src="1797247677783.jpg" alt="sisig"
+            width = "50px">
+
+            <div class="product-info">
+
+                <h3> Pork Sisig</h3>
+
+                <p>Pork Sisig get you more rices.</p>
+
+                <span class="product-price">₱99</span>
+                <button class="btn btn-primary"
+                    onclick="addToCart('PorkSisig', 99)">
+                    Add to Cart
+                </button>
+
+              
+
+            </div>
+        </div>
+
+    </div>
+    
+    
+    
+    <div id="menuSections"></div>
+
+    <section class="admin-panel section">
+      <div class="admin-heading">
+        <div><span class="eyebrow">DEMO INVENTORY MANAGER</span><h2>Manage Menu Items</h2><p>Add new products, update details or availability, and remove items.</p></div>
+        <button id="toggleAdmin" class="btn btn-primary" type="button">Open Manager</button>
+      </div>
+      <div id="adminContent" class="admin-content hidden">
+        <form id="productForm" class="product-form">
+          <input type="hidden" id="productId">
+          <div class="form-grid">
+            <label>Food name<br><input id="productName" required maxlength="60" placeholder="e.g. Chicken Rice Meal"></label><br>
+            <label>Category<br><select id="productCategory" required><option>Food</option><option>Drinks</option><option>Desserts</option><option>Combo Meals</option><option>Specialty</option></select></label><br>
+            <label>Price (₱)<br><input id="productPrice" type="number" min="1" step="0.01" required placeholder="99"></label><br>
+            <label>Image URL (optional)<br><input id="productImage" type="text" placeholder="Enter image filename or image URL"></label><br>
+          </div>
+          <label>Description<br><textarea id="productDescription" rows="2" maxlength="180" placeholder="Short food description"></textarea></label><br>
+          <label class="check-label"><input id="productAvailable" type="checkbox" checked> Available for ordering</label><br>
+          <div class="form-actions"><button class="btn btn-primary" type="submit" id="saveProductBtn">Add Food Item</button><button class="btn btn-light" type="reset" id="clearProductForm">Clear</button></div>
+        </form>
+        <div class="table-wrap"><table><thead><tr><th>Item</th><th>Category</th><th>Price</th><th>Status</th><th>Actions</th></tr></thead><tbody id="inventoryRows"></tbody></table></div>
+        <p class="small-note">Changes are saved in this browser's Local Storage. This manager is a front-end class-project demo, not a secure staff login.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p><strong>Crave Corner</strong> · Good food, friendly prices.</p><p>© <span class="current-year"></span> Crave Corner.</p></footer>
+</body>
+</html>
